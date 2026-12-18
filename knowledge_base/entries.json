@@ -1,0 +1,117 @@
+[
+  {
+    "labels": [
+      "Tomato___Early_blight",
+      "Potato___Early_blight"
+    ],
+    "scientific": "Alternaria spp.",
+    "sources": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+    ],
+    "reviewed": "2026-12-18",
+    "en": {
+      "name": "Early blight",
+      "description": "A fungal disease that often appears first on older leaves of tomato or potato.",
+      "symptoms": "Brown spots with concentric rings and surrounding yellowing.",
+      "causes": "Alternaria fungi can survive in infected crop residue.",
+      "risk": "Wet leaves and humid conditions favor infection.",
+      "prevention": "Rotate crops, mulch the soil and water near the base of plants.",
+      "management": "Check nearby leaves and seek advice from a local extension specialist if damage spreads."
+    },
+    "ur": {
+      "name": "Early Blight",
+      "description": "Yeh fungal bemari aksar tamatar ya aloo ke purane patton par pehle nazar aati hai.",
+      "symptoms": "Bhoore gol daagh jin mein chhallay nazar aate hain aur aas paas peela pan hota hai.",
+      "causes": "Alternaria fungus mutasira fasal ke baqayat mein zinda reh sakti hai.",
+      "risk": "Geelay patte aur nami infection ka khatra barhate hain.",
+      "prevention": "Fasal ki tabdeeli karein, mitti dhakein aur paani jar ke paas dein.",
+      "management": "Qareebi patte check karein aur bemari phail rahi ho to zaraati maahir se mashwara karein."
+    }
+  },
+  {
+    "labels": [
+      "Tomato___Late_blight",
+      "Potato___Late_blight"
+    ],
+    "scientific": "Phytophthora infestans",
+    "sources": [
+      "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+      "https://www.vegetables.cornell.edu/crops/tomatoes/late-blight/"
+    ],
+    "reviewed": "2026-12-18",
+    "en": {
+      "name": "Late blight",
+      "description": "A potentially fast-spreading disease of potato and tomato.",
+      "symptoms": "Irregular dark patches that can look water-soaked, sometimes with white growth beneath leaves.",
+      "causes": "An oomycete that can spread via infected plants and airborne spores.",
+      "risk": "Cool, damp weather and prolonged leaf wetness.",
+      "prevention": "Use clean planting material, check plants frequently and manage volunteer potatoes.",
+      "management": "Seek prompt confirmation from an agriculture expert if symptoms spread quickly."
+    },
+    "ur": {
+      "name": "Late Blight",
+      "description": "Yeh tamatar aur aloo ki bemari hai jo tezi se phail sakti hai.",
+      "symptoms": "Patton par be-tarteeb siyah ya geelay se daagh, aur kabhi neeche safed teh.",
+      "causes": "Phytophthora infestans mutasira paudon aur hawa mein spores ke zariye phail sakta hai.",
+      "risk": "Thanda aur nam mausam aur dair tak geelay patte.",
+      "prevention": "Saaf beej ya pauday istemal karein aur fasal ko baqaidgi se check karein.",
+      "management": "Agar alamat tezi se phail rahi hon to foran zaraati maahir se tasdeeq karwain."
+    }
+  },
+  {
+    "labels": [
+      "Potato___healthy"
+    ],
+    "scientific": null,
+    "sources": [
+      "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-potatoes"
+    ],
+    "reviewed": "2026-12-18",
+    "en": {
+      "name": "Healthy potato",
+      "description": "The model's healthy potato class represents leaves without the visible patterns of the supported diseases.",
+      "symptoms": "Inspect leaves for discoloration, new spots, wilt or sudden changes.",
+      "causes": "Growing conditions, physical damage, pests and diseases can all change how leaves look.",
+      "risk": "Prolonged leaf wetness can encourage some leaf diseases.",
+      "prevention": "Give plants enough airflow and check several leaves regularly.",
+      "management": "Photograph new symptoms and ask a local agriculture expert if they persist or spread."
+    },
+    "ur": {
+      "name": "Sehatmand aloo",
+      "description": "Model ki is class mein aloo ke aise patte hain jin par model ki pehchani hui bemariyon ki alamat nazar nahin aatin.",
+      "symptoms": "Patton par peela pan, naye daagh, murjhana ya achanak tabdeeli check karein.",
+      "causes": "Mausam, chot, keeray aur bemari patton ki shakal badal sakte hain.",
+      "risk": "Patton ka dair tak geela rehna kuch bemariyon ka khatra barhata hai.",
+      "prevention": "Paudon ke darmiyan hawa ka rasta rakhein aur kai patte baqaidgi se dekhein.",
+      "management": "Nayi alamat ki tasveer lein aur agar woh barhein to zaraati maahir se mashwara karein."
+    }
+  },
+  {
+    "labels": [
+      "Tomato___healthy"
+    ],
+    "scientific": null,
+    "sources": [
+      "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes"
+    ],
+    "reviewed": "2026-12-18",
+    "en": {
+      "name": "Healthy tomato",
+      "description": "The model's healthy tomato class represents leaves without the visible patterns of the supported diseases.",
+      "symptoms": "Inspect leaves for discoloration, new spots, wilt or sudden changes.",
+      "causes": "Growing conditions, physical damage, pests and diseases can all change how leaves look.",
+      "risk": "Prolonged leaf wetness can encourage some leaf diseases.",
+      "prevention": "Give plants enough airflow and check several leaves regularly.",
+      "management": "Photograph new symptoms and ask a local agriculture expert if they persist or spread."
+    },
+    "ur": {
+      "name": "Sehatmand tamatar",
+      "description": "Model ki is class mein tamatar ke aise patte hain jin par model ki pehchani hui bemariyon ki alamat nazar nahin aatin.",
+      "symptoms": "Patton par peela pan, naye daagh, murjhana ya achanak tabdeeli check karein.",
+      "causes": "Mausam, chot, keeray aur bemari patton ki shakal badal sakte hain.",
+      "risk": "Patton ka dair tak geela rehna kuch bemariyon ka khatra barhata hai.",
+      "prevention": "Paudon ke darmiyan hawa ka rasta rakhein aur kai patte baqaidgi se dekhein.",
+      "management": "Nayi alamat ki tasveer lein aur agar woh barhein to zaraati maahir se mashwara karein."
+    }
+  }
+]

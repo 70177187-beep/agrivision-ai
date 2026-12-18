@@ -1,0 +1,40 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "version": "pv-tomato-potato-1.1",
+  "labels": [
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "input_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "dataset": "PlantVillage color 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+  "threshold": 0.75,
+  "margin": 0.3,
+  "evaluation": {
+    "accuracy": 0.9588638589618022,
+    "top3_accuracy": 1.0,
+    "ece_equal_frequency": 0.02266581191605615,
+    "examples": 1021,
+    "score_gate_coverage": 0.9686581782566112,
+    "accepted_accuracy": 0.9666329625884732,
+    "macro_f1": 0.9528242211703727,
+    "weighted_f1": 0.9589997534730474
+  },
+  "sha256": {
+    "model.pt": "eb9946df5a79526d44b699ef676857b749326b7bc55be8d6d789dd8a1d4fbeaa",
+    "model.onnx": "0232d8f00f06787face2092f44c132080a6b5df6c04a26e7b1633385c6674e92"
+  }
+}

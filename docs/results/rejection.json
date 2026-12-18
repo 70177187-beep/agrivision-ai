@@ -1,0 +1,41 @@
+{
+  "valid_examples": 4,
+  "rejected": 4,
+  "results": [
+    {
+      "file": "building-china.jpg",
+      "status": "uncertain",
+      "warnings": [
+        "confidence",
+        "margin"
+      ],
+      "top_score": 0.550600528717041
+    },
+    {
+      "file": "face-astronaut.png",
+      "status": "uncertain",
+      "warnings": [
+        "leaf_signal",
+        "confidence",
+        "margin"
+      ],
+      "top_score": 0.4475776255130768
+    },
+    {
+      "file": "object-coins.png",
+      "status": "uncertain",
+      "warnings": [
+        "leaf_signal"
+      ],
+      "top_score": 0.8616157174110413
+    },
+    {
+      "file": "vehicle-rocket.jpg",
+      "status": "uncertain",
+      "warnings": [
+        "leaf_signal"
+      ],
+      "top_score": 0.9943311214447021
+    }
+  ]
+}

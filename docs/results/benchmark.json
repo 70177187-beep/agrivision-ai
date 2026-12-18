@@ -1,0 +1,16 @@
+{
+  "grad_cam_first_ms": 97.16130000015255,
+  "grad_cam_warm_ms": 22.100099999079248,
+  "iterations": 20,
+  "onnx_load_ms": 83.88639999975567,
+  "onnx_first_ms": 4.256299998814939,
+  "onnx_median_ms": 2.7659499992296332,
+  "pytorch_load_ms": 67.58949999857577,
+  "pytorch_first_ms": 19.108599997707643,
+  "pytorch_median_ms": 9.505500000159373,
+  "decode_ms": 14.605200001824414,
+  "preprocessing_ms": 1.2162999992142431,
+  "onnx_size_bytes": 6105636,
+  "working_set_mb": 352.8828125,
+  "peak_working_set_mb": 352.8828125
+}

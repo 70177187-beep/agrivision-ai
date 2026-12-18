@@ -1,0 +1,18 @@
+{
+  "labels": [
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "seed": 42,
+  "input_size": 224,
+  "batch_size": 32,
+  "epochs": 12,
+  "fine_tune_epochs": 0,
+  "patience": 4,
+  "threads": 4,
+  "lr": 0.003
+}

@@ -1,0 +1,1926 @@
+{
+  "version": "pv-tomato-potato-1.3",
+  "baseline": "pv-tomato-potato-1.1",
+  "labels": [
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "plantvillage_source": "PlantVillage color 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+  "plantdoc_source": "https://github.com/pratikkayal/PlantDoc-Dataset",
+  "plantdoc_excluded": [],
+  "validation_fit": {
+    "examples": 1008,
+    "accepted": 927,
+    "accuracy_among_accepted": 0.9924487594390508,
+    "raw_nll": 0.06341785645786559,
+    "calibrated_nll": 0.057634916848457986
+  },
+  "support_classifier": {
+    "intercept": 2.427297559366813,
+    "minimum": 0.5576550364494324,
+    "fit_classes": [
+      "Blueberry___healthy",
+      "Peach___healthy",
+      "Strawberry___healthy"
+    ],
+    "training_negatives": 740,
+    "validation_negatives": 356,
+    "validation_negative_rejection": 0.9971910112359551
+  },
+  "thresholds": {
+    "temperature": 1.436586861965589,
+    "entropy_max": 0.5,
+    "distance_max": 0.15725809335708618,
+    "threshold": 0.65,
+    "margin": 0.25
+  },
+  "plantvillage": {
+    "size": 1021,
+    "scored": 1021,
+    "overall_accuracy": 0.9588638589618022,
+    "balanced_accuracy_observed_classes": 0.950944123399851,
+    "macro_f1": 0.9528242211703727,
+    "classification": {
+      "Potato___Early_blight": {
+        "precision": 0.9931972789115646,
+        "recall": 0.9605263157894737,
+        "f1-score": 0.9765886287625418,
+        "support": 152.0
+      },
+      "Potato___Late_blight": {
+        "precision": 0.8963414634146342,
+        "recall": 0.9671052631578947,
+        "f1-score": 0.930379746835443,
+        "support": 152.0
+      },
+      "Potato___healthy": {
+        "precision": 0.9565217391304348,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9361702127659575,
+        "support": 24.0
+      },
+      "Tomato___Early_blight": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9210526315789473,
+        "f1-score": 0.9271523178807947,
+        "support": 152.0
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.9609929078014184,
+        "recall": 0.9442508710801394,
+        "f1-score": 0.9525483304042179,
+        "support": 287.0
+      },
+      "Tomato___healthy": {
+        "precision": 0.9921568627450981,
+        "recall": 0.9960629921259843,
+        "f1-score": 0.9941060903732809,
+        "support": 254.0
+      },
+      "accuracy": 0.9588638589618022,
+      "macro avg": {
+        "precision": 0.9554239308894138,
+        "recall": 0.950944123399851,
+        "f1-score": 0.9528242211703727,
+        "support": 1021.0
+      },
+      "weighted avg": {
+        "precision": 0.9596923456568476,
+        "recall": 0.9588638589618022,
+        "f1-score": 0.9589997534730474,
+        "support": 1021.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        146,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        147,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        2,
+        22,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        0,
+        140,
+        6,
+        1
+      ],
+      [
+        0,
+        5,
+        0,
+        10,
+        271,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        253
+      ]
+    ],
+    "calibration_raw": {
+      "ece_equal_frequency": 0.02266578792241364,
+      "nll": 0.1534252166748047
+    },
+    "calibration_scaled": {
+      "ece_equal_frequency": 0.012169335486256068,
+      "nll": 0.1265304982662201
+    },
+    "accepted": 937,
+    "accepted_correct": 908,
+    "accepted_accuracy": 0.9690501600853789,
+    "outcomes": {
+      "diseased": 666,
+      "uncertain": 22,
+      "healthy": 271,
+      "unsupported": 62
+    },
+    "per_class": {
+      "Potato___Early_blight": {
+        "tested": 152,
+        "accepted": 150,
+        "accepted_correct": 145
+      },
+      "Potato___Late_blight": {
+        "tested": 152,
+        "accepted": 147,
+        "accepted_correct": 144
+      },
+      "Potato___healthy": {
+        "tested": 24,
+        "accepted": 23,
+        "accepted_correct": 22
+      },
+      "Tomato___Early_blight": {
+        "tested": 152,
+        "accepted": 143,
+        "accepted_correct": 134
+      },
+      "Tomato___Late_blight": {
+        "tested": 287,
+        "accepted": 226,
+        "accepted_correct": 216
+      },
+      "Tomato___healthy": {
+        "tested": 254,
+        "accepted": 248,
+        "accepted_correct": 247
+      }
+    },
+    "first_by_class": {
+      "Potato___Early_blight": {
+        "input": "Potato___Early_blight/0c4f6f72-c7a2-42e1-9671-41ab3bf37fe7___RS_Early.B 6752.JPG",
+        "status": "diseased",
+        "prediction": "Potato___Early_blight",
+        "warnings": [],
+        "raw_top_label": "Potato___Early_blight"
+      },
+      "Potato___Late_blight": {
+        "input": "Potato___Late_blight/74d5c9b6-c99f-4ba2-8180-6c35bb5de820___RS_LB 2811.JPG",
+        "status": "diseased",
+        "prediction": "Potato___Late_blight",
+        "warnings": [],
+        "raw_top_label": "Potato___Late_blight"
+      },
+      "Potato___healthy": {
+        "input": "Potato___healthy/60e9a878-13e0-4345-964c-fd807cd20bbb___RS_HL 1876.JPG",
+        "status": "healthy",
+        "prediction": "Potato___healthy",
+        "warnings": [],
+        "raw_top_label": "Potato___healthy"
+      },
+      "Tomato___Early_blight": {
+        "input": "Tomato___Early_blight/1b4a2ad5-057d-4fac-9188-648edbe49751___RS_Erly.B 7767.JPG",
+        "status": "diseased",
+        "prediction": "Tomato___Early_blight",
+        "warnings": [],
+        "raw_top_label": "Tomato___Early_blight"
+      },
+      "Tomato___Late_blight": {
+        "input": "Tomato___Late_blight/1b212ad6-e65a-4467-bfd1-9f9139070d33___GHLB2 Leaf 8609.JPG",
+        "status": "diseased",
+        "prediction": "Tomato___Late_blight",
+        "warnings": [],
+        "raw_top_label": "Tomato___Late_blight"
+      },
+      "Tomato___healthy": {
+        "input": "Tomato___healthy/3d0c2ad7-4fc4-48df-9ee0-11932921ddd0___RS_HL 0633.JPG",
+        "status": "healthy",
+        "prediction": "Tomato___healthy",
+        "warnings": [],
+        "raw_top_label": "Tomato___healthy"
+      }
+    },
+    "latency_preprocessing_and_onnx": {
+      "mean_ms": 19.880538981408993,
+      "p50_ms": 15.906999997241655,
+      "p95_ms": 41.25719999865396,
+      "p99_ms": 62.14421999975447
+    },
+    "max_absolute_logit_delta_from_previous_release": 0.0
+  },
+  "plantdoc": {
+    "size": 43,
+    "scored": 43,
+    "overall_accuracy": 0.3953488372093023,
+    "balanced_accuracy_observed_classes": 0.37277777777777776,
+    "macro_f1": 0.25937149270482607,
+    "classification": {
+      "Potato___Early_blight": {
+        "precision": 0.6666666666666666,
+        "recall": 0.25,
+        "f1-score": 0.36363636363636365,
+        "support": 8.0
+      },
+      "Potato___Late_blight": {
+        "precision": 0.5,
+        "recall": 0.125,
+        "f1-score": 0.2,
+        "support": 8.0
+      },
+      "Potato___healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "Tomato___Early_blight": {
+        "precision": 0.4444444444444444,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.5925925925925926,
+        "support": 9.0
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.3,
+        "recall": 0.6,
+        "f1-score": 0.4,
+        "support": 10.0
+      },
+      "Tomato___healthy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "accuracy": 0.3953488372093023,
+      "macro avg": {
+        "precision": 0.3185185185185185,
+        "recall": 0.3106481481481482,
+        "f1-score": 0.25937149270482607,
+        "support": 43.0
+      },
+      "weighted avg": {
+        "precision": 0.37984496124031003,
+        "recall": 0.3953488372093023,
+        "f1-score": 0.32191684284707545,
+        "support": 43.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        0,
+        3,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        5,
+        0
+      ]
+    ],
+    "calibration_raw": {
+      "ece_equal_frequency": 0.565601971260337,
+      "nll": 7.9243645668029785
+    },
+    "calibration_scaled": {
+      "ece_equal_frequency": 0.5337399258170017,
+      "nll": 5.56602668762207
+    },
+    "accepted": 0,
+    "accepted_correct": 0,
+    "accepted_accuracy": null,
+    "outcomes": {
+      "unsupported": 43
+    },
+    "per_class": {
+      "Potato___Early_blight": {
+        "tested": 8,
+        "accepted": 0,
+        "accepted_correct": 0
+      },
+      "Potato___Late_blight": {
+        "tested": 8,
+        "accepted": 0,
+        "accepted_correct": 0
+      },
+      "Potato___healthy": {},
+      "Tomato___Early_blight": {
+        "tested": 9,
+        "accepted": 0,
+        "accepted_correct": 0
+      },
+      "Tomato___Late_blight": {
+        "tested": 10,
+        "accepted": 0,
+        "accepted_correct": 0
+      },
+      "Tomato___healthy": {
+        "tested": 8,
+        "accepted": 0,
+        "accepted_correct": 0
+      }
+    },
+    "first_by_class": {
+      "Potato___Early_blight": {
+        "input": "Potato leaf early blight/0000-3023.jpg",
+        "status": "unsupported",
+        "prediction": null,
+        "warnings": [
+          "outside_distribution"
+        ],
+        "raw_top_label": "Tomato___Early_blight"
+      },
+      "Potato___Late_blight": {
+        "input": "Potato leaf late blight/0008-1421_0.jpeg_itok_FMtmgePj.jpg",
+        "status": "unsupported",
+        "prediction": null,
+        "warnings": [
+          "outside_distribution"
+        ],
+        "raw_top_label": "Potato___Late_blight"
+      },
+      "Tomato___Early_blight": {
+        "input": "Tomato Early blight leaf/0016-039b47d574bc4bb8a14259a1cd96a741.jpg",
+        "status": "unsupported",
+        "prediction": null,
+        "warnings": [
+          "outside_distribution"
+        ],
+        "raw_top_label": "Tomato___Early_blight"
+      },
+      "Tomato___Late_blight": {
+        "input": "Tomato leaf late blight/0025-110822-206-Tomato-blight.jpg",
+        "status": "unsupported",
+        "prediction": null,
+        "warnings": [
+          "outside_distribution"
+        ],
+        "raw_top_label": "Tomato___Late_blight"
+      },
+      "Tomato___healthy": {
+        "input": "Tomato leaf/0035-1684.jpg",
+        "status": "unsupported",
+        "prediction": null,
+        "warnings": [
+          "outside_distribution"
+        ],
+        "raw_top_label": "Tomato___Late_blight"
+      }
+    },
+    "latency_preprocessing_and_onnx": {
+      "mean_ms": 25.64556744179098,
+      "p50_ms": 16.3920999984839,
+      "p95_ms": 58.60556000188807,
+      "p99_ms": 98.88053999915417
+    },
+    "max_absolute_logit_delta_from_previous_release": 0.0
+  },
+  "unsupported": {
+    "categories": {
+      "Apple___healthy": {
+        "total": 40,
+        "rejected": 37
+      },
+      "Grape___healthy": {
+        "total": 40,
+        "rejected": 25
+      },
+      "Pepper,_bell___healthy": {
+        "total": 40,
+        "rejected": 23
+      },
+      "Soybean___healthy": {
+        "total": 40,
+        "rejected": 23
+      },
+      "non_leaf_photo": {
+        "total": 5,
+        "rejected": 5
+      },
+      "blur": {
+        "total": 1,
+        "rejected": 1
+      },
+      "screenshot": {
+        "total": 1,
+        "rejected": 1
+      },
+      "corrupt": {
+        "total": 1,
+        "rejected": 1
+      }
+    },
+    "cases": [
+      {
+        "input": "0055dd26-23a7-4415-ac61-e0b44ebfaf80___RS_HL 5672.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "0646a42e-9fdd-4914-9879-50843fe1ac6d___RS_HL 6111.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "0d3fa72f-0441-45e8-b30f-a83904f48f99___RS_HL 6261.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "12f455c2-a44e-4069-a8fb-b7bec17d23c1___RS_HL 5895.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "167f191e-491b-471a-8dc7-ba76315fef0a___RS_HL 7279.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "1cb890ab-c267-467f-abbc-be9023cb55ff___RS_HL 5667.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "221bfc6b-53d8-4677-8590-8f51530a9661___RS_HL 7260.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "2735c32b-b407-4714-b190-2b35d8e9a61f___RS_HL 8104.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "2d7f4c07-f4f4-4589-aa82-49e05e5b253b___RS_HL 8056.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "35f0c52c-8a43-4bf2-8d55-2a827dbc5c4d___RS_HL 7251.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "3adc3359-b27d-4eea-bffc-7422a9a15536___RS_HL 5755.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "41628932-5547-443e-8659-ed8ad6be820e___RS_HL 5711.JPG",
+        "category": "Apple___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "48cdfda2-59c7-4de9-96e2-a38dffd80754___RS_HL 6158.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "4e817ac6-818a-431f-af6d-e44477f9b649___RS_HL 7616.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "55b3e1e7-0bd4-4e0b-b929-19d68fc43e23___RS_HL 7653.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "5bfc7dd9-17aa-4e40-b7f3-6033dc95f408___RS_HL 5717.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "62047680-5efb-4779-99e0-d2bfe2ddba8a___RS_HL 7791.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "68feaaac-b503-4202-99fb-2cb86ad427c3___RS_HL 7916.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "725fe867-1075-471a-b69d-6553d1445216___RS_HL 6127.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "7804bbbb-77aa-4556-ba93-a47fed2eb008___RS_HL 6159.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "801956aa-445e-4bb8-90bb-49dcea55c679___RS_HL 5865.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "8656f9ff-3a95-4350-af32-82ed2fbff533___RS_HL 7976.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "8bc978ac-e3b2-4466-a180-731dcbb71a59___RS_HL 8167.JPG",
+        "category": "Apple___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "9290b98f-6984-44d4-b2d5-6eca9177156e___RS_HL 7458.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "9aa3bace-83a4-4572-a2b2-cc12dcb4cafa___RS_HL 5742.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "a11acc05-8bd6-43f7-9b9e-3899a0bbce2c___RS_HL 7658.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "a8af4c4f-6022-4e82-99bf-b0044e1bd3c3___RS_HL 8003.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "afc0668a-0e88-4fa3-a91b-acf3f54551d7___RS_HL 7800.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "b85dfb75-f620-427c-9108-02547560a2b4___RS_HL 5913.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "be0f61c7-6307-4492-8a2c-50987ca6890e___RS_HL 7403.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c3dfce5d-2232-4b97-8821-6f5c32553fb7___RS_HL 8149.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c9ea6277-0581-43dd-91d6-3fddfdf447be___RS_HL 7412.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "d1660af9-58e5-458f-b125-4940f06711c0___RS_HL 7522.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "d6035c7f-f163-4c6b-ba51-d61d10ca1fed___RS_HL 8109.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "da91e28c-3e10-406c-be5c-d10afd8e183d___RS_HL 6041.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "e181a90b-4e75-418b-a8d8-98173cd8bd1a___RS_HL 8194.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ea45b7c8-f1c2-42c0-bfec-96444c58ddd0___RS_HL 6004.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "f1ff3bc9-8483-4255-a252-95433e00d5e2___RS_HL 7509.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "f864bef8-0fb1-43e1-866f-a1e78336be9f___RS_HL 7521.JPG",
+        "category": "Apple___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "ffb59eab-a2c5-471b-96f9-7699d5504b4d___RS_HL 7390.JPG",
+        "category": "Apple___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "00e00912-bf75-4cf8-8b7d-ad64b73bea5f___Mt.N.V_HL 6067.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "07c7232b-5cdb-4bab-9413-e0108a48526f___Mt.N.V_HL 8957.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "0e599f33-3a12-462e-adc1-b47a0d1fc6d8___Mt.N.V_HL 9126.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "11c32403-6d55-4f16-8c16-fae9c04a9920___Mt.N.V_HL 9008.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "17572261-c800-42b7-8baf-2f73f7657578___Mt.N.V_HL 9009.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "1e126702-2613-4265-b2df-03648d947627___Mt.N.V_HL 9108.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "2483db02-a7f8-4a09-8bd0-76dfcd130671___Mt.N.V_HL 6111.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "2ad9b06e-ad3f-4da1-999b-fefe59ebf9e1___Mt.N.V_HL 6148.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "304f5d6d-b17f-4e89-9196-9e649f117d03___Mt.N.V_HL 6189.JPG",
+        "category": "Grape___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "36add77f-5e02-41b0-97e7-b1c14f91acfc___Mt.N.V_HL 6120.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "3d4723f3-7abf-4f74-adf2-7313e64c8c09___Mt.N.V_HL 6162.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "4a2e44c5-aa80-4052-bc4a-5d6324ae5f3e___Mt.N.V_HL 6207.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "4dd8290b-03c6-4c67-972a-357c3de6e7cc___Mt.N.V_HL 6036.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "52bb5946-964f-4dce-a8b8-8c01bdd8737d___Mt.N.V_HL 6078.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "580e79e8-9e89-41c8-930c-bd3eafb818b2___Mt.N.V_HL 6196.JPG",
+        "category": "Grape___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "5fccb358-a1fd-4cdb-a9a8-da8b2a3e184c___Mt.N.V_HL 8954.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "666536ee-371f-46c2-b20d-f6fc87847cb1___Mt.N.V_HL 8944.JPG",
+        "category": "Grape___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "6c83cc71-8d08-4568-8dc5-5a30c653c564___Mt.N.V_HL 9003.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "7276406c-b1ce-4c23-af0a-2c1c38e6e1a2___Mt.N.V_HL 9099.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "789501fb-f627-40eb-bb6d-ffc25e179ad0___Mt.N.V_HL 8908.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "81c43511-4903-46db-9022-38c756418f34___Mt.N.V_HL 9124.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "87c9d8e2-3009-4e40-9db4-8fe35ab76599___Mt.N.V_HL 6058.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "8c5181ab-8b06-41a8-9b26-b3be052dcea1___Mt.N.V_HL 8905.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "92fbe3df-dc85-4e06-8109-3a14f5109b29___Mt.N.V_HL 6173.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "98483d5a-cdee-4a61-9cb3-03913dbaa850___Mt.N.V_HL 9116.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "9d298426-9f1f-4d43-a568-f38790eaff75___Mt.N.V_HL 9025.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "a58dadba-775a-4053-8261-16a071479d1c___Mt.N.V_HL 9027.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "acfa3deb-4d93-4afa-bbfb-94ac8e442545___Mt.N.V_HL 9119.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "b3a5441e-385d-444e-bf4b-3c7d3cdf36e6___Mt.N.V_HL 9101.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "bcbb4e29-0986-425c-af3a-bb7be3736548___Mt.N.V_HL 6020.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c197dfe9-44d6-4a7e-bb5a-75e2bf05380b___Mt.N.V_HL 6100.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c7eee9a0-9a46-448f-a59a-9385132c979b___Mt.N.V_HL 9075.JPG",
+        "category": "Grape___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "cdecb518-57f1-45f1-bfd6-bf97697215c2___Mt.N.V_HL 6037.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "d61f8828-71c9-4f3d-85e7-47a33b2fd3fe___Mt.N.V_HL 8906.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "daf0e2e3-1d2b-4fcf-9dba-1ffa7605766e___Mt.N.V_HL 6210.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "e4dc54f7-46a2-47d4-889c-477883df2767___Mt.N.V_HL 9079.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ec1a4297-7055-4ff3-9635-de6f5b2b6533___Mt.N.V_HL 9013.JPG",
+        "category": "Grape___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "f37f2d8a-9f14-4b68-a680-3f2a483ccb6f___Mt.N.V_HL 9073.JPG",
+        "category": "Grape___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "fa55ec79-9e54-4cb7-a926-658fb7afe4d6___Mt.N.V_HL 9056.JPG",
+        "category": "Grape___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ff99a93a-ec9b-4a6d-a5e1-1a015cada478___Mt.N.V_HL 9057.JPG",
+        "category": "Grape___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "00100ffa-095e-4881-aebf-61fe5af7226e___JR_HL 7886.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "06ae69f3-53f7-4ad8-b6b0-185dd26b2fc0___JR_HL 7971.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "0eb476b9-8b21-4b24-adef-7db813abbca3___JR_HL 7926.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "15357dc6-ebde-4ce0-a230-4a1e07b08ecd___JR_HL 8098.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "1be321d5-d2cc-4945-b2f3-a36c41160838___JR_HL 7596.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "22066048-462c-4d8d-9b42-ef0cd0c632a9___JR_HL 8631.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "2a42396f-f9a9-47cc-9dd7-7149faf1e0e2___JR_HL 8544.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "31186a00-f246-4438-9ae7-f0b36aa9596e___JR_HL 7884.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "37829073-ac95-4e17-a0d2-56bfb8358ebf___JR_HL 7819.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "3e26a2d8-a7f6-4d3f-bcb7-63ab63b0ff39___JR_HL 8043.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "46e9256c-6590-4ad9-b6d3-c0c140ab0bd3___JR_HL 7887.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "4cff9a88-e36d-4c5a-aa11-9812ef5b063a___JR_HL 5940.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "53f174d6-faad-427c-9d22-ca04786f3a9a___JR_HL 8352.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "5a6ed509-461a-4ad4-bf52-fe967df0fc09___JR_HL 8598.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "5f95cd89-5dfd-4b90-8f3a-7aa5a18020fa___JR_HL 8006.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "65cb29a7-d70b-4e0d-a6c6-812a28232243___JR_HL 8879.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "6c88680c-ed4b-45ba-a8d0-90d6ee26d618___JR_HL 7925.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "72c50697-b546-4737-a9bc-e14d1d6f71cd___JR_HL 8575.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "7a6e3db8-ff01-4fb8-888c-0bda136900c6___JR_HL 8835.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "8107009b-3754-4598-902a-5f895dd303cb___JR_HL 5932.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "882f3f71-6ff3-42ce-9aa1-bad47c7b18f3___JR_HL 8615.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "8da449fa-7fa0-4be4-80d0-e86713eb8e7a___JR_HL 8198.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "939d6e91-0bd9-4b1a-a608-5b2bfbd94258___JR_HL 7600.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "99df36d6-159e-45e7-81a3-b706b69e4171___JR_HL 8500.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "9e0133d9-bd97-40cc-8968-c786c229c6bb___JR_HL 8017.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "a4c24951-a967-469c-8d14-0d2dc25cfc9d___JR_HL 5821.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ab4b562f-c5f1-4c24-826e-5993dbab9400___JR_HL 7780.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "b1b97da5-2df5-4530-913a-721a35881ebf___JR_HL 8877.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ba1efeef-5033-4193-bb7a-8b0c4da81cb8___JR_HL 8084.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c0970a6a-0a3c-4582-99c1-1c2bf433b253___JR_HL 8757.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c6dfe386-62c3-464d-8815-2a6c08531d11___JR_HL 8538.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "cc953a5e-f81b-4224-9690-c38ae63281bb___JR_HL 8579.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "d2e09fdd-8ee6-4cd1-8bd4-16124dc16962___JR_HL 7918.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "d93007b0-adaa-43d4-80be-d796d59944e6___JR_HL 7683.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "de2f3a82-6e1b-4697-882f-1bb01dae700e___JR_HL 8491.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "e4556f75-9a3d-4335-97de-c29d70383d57___JR_HL 7668.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "ed98eb62-1955-4542-8850-ff2865c3d521___JR_HL 7940.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "f3c34e2d-5b85-44fc-96b6-e23cbae88046___JR_HL 7682.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "diseased",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "fa950a7a-dddd-4ae7-9925-a35452e2da4d___JR_HL 8502.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ffd8d1a7-1596-4c8a-bd05-1e284b8cfaa5___JR_HL 8266.JPG",
+        "category": "Pepper,_bell___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "0007ca44-b81d-475c-b8b5-c226a041f020___RS_HL 6331.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "06df0bf7-9da9-4e9b-9faa-004d39a81acf___RS_HL 4148.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "0d95ffb5-68ae-437c-8971-4b3c3c6b6e21___RS_HL 4059.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "146d4f36-512f-451a-9868-c29a99f692c0___RS_HL 5633.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "1b5d34e6-f5ba-4828-b465-6389f9e2348f___RS_HL 2911.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "21fcf598-78bc-4e22-936b-5dceae639bee___RS_HL 3073.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "28a21b0a-3b22-4edb-a267-51722c75e7b9___RS_HL 7473.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "2e8f8e69-df4a-4263-a0e5-70b8cc3abcba___RS_HL 6196.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "3537b149-69be-4099-ba8b-8a758d53a13c___RS_HL 5190.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "3c3800b5-000f-4e75-bc21-64493fe58892___RS_HL 6387.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "431006f8-c905-4fbd-8589-79c1cd16fdf7___RS_HL 7307.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "49e224ed-5151-4e42-9612-6e24e2528b2f___RS_HL 7075.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "50432498-31af-4567-a516-a7197568e5b1___RS_HL 6687.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "5650269c-98e4-4bef-bcc3-97f201fb918b___RS_HL 3776.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "5ce70964-a66d-4d89-84fa-46febf6cb59c___RS_HL 7140.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "63e0c050-fff0-42e1-996d-9e92364618e5___RS_HL 4099.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "6a4f5288-ea86-41b8-8f08-d30a71d6796d___RS_HL 3247.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "71185204-eff0-4bc3-914a-bb253845805a___RS_HL 5473.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "76e5a39e-1f60-4169-a407-94c1e43a3d0a___RS_HL 6638.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "7cc3160f-8925-408a-8cf0-c1caa4c35fb4___RS_HL 6383.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "83fa1e32-6de4-44ee-83ef-30d6be92d470___RS_HL 3348.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "8a9fa8ed-4e9f-4e6e-9505-4d07a8e1d611___RS_HL 3353.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "9086b538-fd9d-4293-88b3-6504954fafe2___RS_HL 3847.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "97f8b05e-2c01-4f17-9c77-272c57f3e41f___RS_HL 7223.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "entropy"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "9e7ef4e8-e4fd-4eab-8cd0-50b9ec7cf5a5___RS_HL 4948.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "a522afba-a47b-453e-bb3e-bcd4f8d3a411___RS_HL 3253.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "ac3cc2ca-1abd-445e-b305-10deef9a5033___RS_HL 5546 1.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "b2f0f3c4-ade2-4ed0-a7fe-ebd963ad97a8___RS_HL 3866.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "b9a475ce-1d7e-45a8-8f73-2cf2c6b2e020___RS_HL 4868.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "bffe8e46-8622-423b-ab4d-ecf3c4ae319a___RS_HL 4044.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence",
+          "margin"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "c605e84a-a692-400a-8f24-bcfe71365812___RS_HL 3401.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "cc8968e6-f38c-4ce1-9e1f-bdc17c36d00b___RS_HL 6666.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "d2a8aba4-123f-4ccf-9698-a208abe89951___RS_HL 2960.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "d898bc04-5497-4d2c-b3cd-2a1d28161a32___RS_HL 2766.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "def71639-5048-448d-b43b-e9ca1726e434___RS_HL 3171.JPG",
+        "category": "Soybean___healthy",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "e6abe92d-1064-497a-8116-be5094e7e4cd___RS_HL 4177.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "ed73360c-d06b-4185-9f7b-2897ab559c25___RS_HL 5534 1.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "f3c48c13-8f8b-489a-b00f-a392e901b2a3___RS_HL 3518.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "f9a9d6c8-3493-4170-8959-c05a898d7eee___RS_HL 5648 1.JPG",
+        "category": "Soybean___healthy",
+        "status": "healthy",
+        "warnings": [],
+        "accepted": true
+      },
+      {
+        "input": "fff606e6-7949-44cf-90d3-9507d2a97cfe___RS_HL 4083.JPG",
+        "category": "Soybean___healthy",
+        "status": "uncertain",
+        "warnings": [
+          "confidence"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "building-china.jpg",
+        "category": "non_leaf_photo",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "face-astronaut.png",
+        "category": "non_leaf_photo",
+        "status": "unsupported",
+        "warnings": [
+          "leaf_signal",
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "object-coins.png",
+        "category": "non_leaf_photo",
+        "status": "unsupported",
+        "warnings": [
+          "leaf_signal",
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "vehicle-rocket.jpg",
+        "category": "non_leaf_photo",
+        "status": "unsupported",
+        "warnings": [
+          "leaf_signal",
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "car.jpg",
+        "category": "non_leaf_photo",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "blur",
+        "category": "blur",
+        "status": "unsupported",
+        "warnings": [
+          "blur",
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "screenshot",
+        "category": "screenshot",
+        "status": "unsupported",
+        "warnings": [
+          "outside_distribution"
+        ],
+        "accepted": false
+      },
+      {
+        "input": "corrupt",
+        "category": "corrupt",
+        "status": "invalid_input",
+        "error": "Image could not be decoded.",
+        "accepted": false
+      }
+    ]
+  }
+}

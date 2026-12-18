@@ -1,0 +1,11 @@
+.git
+.runtime
+.venv
+storage
+ml/datasets
+ml/checkpoints
+ml/releases
+frontend/node_modules
+frontend/dist
+.env
+.env.*

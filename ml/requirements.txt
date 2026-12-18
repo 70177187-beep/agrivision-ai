@@ -1,0 +1,5 @@
+onnx==1.18.0
+scikit-learn==1.6.1
+matplotlib==3.10.3
+psutil==7.0.0
+

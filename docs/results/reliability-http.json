@@ -1,0 +1,22 @@
+{
+  "first_http_scan_ms": 99.36269999889191,
+  "warm_http_scan_median_ms": 23.596200000611134,
+  "median_db_save_ms": 3.8311999996949453,
+  "scan_status": "diseased",
+  "prediction": {
+    "label": "Tomato___Early_blight",
+    "crop": "Tomato",
+    "disease": "Early blight",
+    "status": "diseased",
+    "confidence": 0.9910804629325867
+  },
+  "first_http_grad_cam_ms": 5530.709199996636,
+  "verified_routes": [
+    "frontend",
+    "prediction",
+    "history",
+    "Grad-CAM",
+    "English PDF",
+    "Roman Urdu PDF"
+  ]
+}

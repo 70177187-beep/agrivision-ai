@@ -1,0 +1,113 @@
+{
+  "accuracy": 0.3953488372093023,
+  "top3_accuracy": 0.7906976744186046,
+  "ece_equal_frequency": 0.5656025354252305,
+  "examples": 43,
+  "score_gate_coverage": 0.9534883720930233,
+  "accepted_accuracy": 0.36585365853658536,
+  "macro_f1": 0.25937149270482607,
+  "weighted_f1": 0.32191684284707545,
+  "classification": {
+    "Potato___Early_blight": {
+      "precision": 0.6666666666666666,
+      "recall": 0.25,
+      "f1-score": 0.36363636363636365,
+      "support": 8.0
+    },
+    "Potato___Late_blight": {
+      "precision": 0.5,
+      "recall": 0.125,
+      "f1-score": 0.2,
+      "support": 8.0
+    },
+    "Potato___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.4444444444444444,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.5925925925925926,
+      "support": 9.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.3,
+      "recall": 0.6,
+      "f1-score": 0.4,
+      "support": 10.0
+    },
+    "Tomato___healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 8.0
+    },
+    "accuracy": 0.3953488372093023,
+    "macro avg": {
+      "precision": 0.3185185185185185,
+      "recall": 0.3106481481481482,
+      "f1-score": 0.25937149270482607,
+      "support": 43.0
+    },
+    "weighted avg": {
+      "precision": 0.37984496124031003,
+      "recall": 0.3953488372093023,
+      "f1-score": 0.32191684284707545,
+      "support": 43.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      2,
+      1,
+      0,
+      3,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      8,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      5,
+      0
+    ]
+  ],
+  "evaluation_set": "PlantDoc test subset",
+  "excluded": []
+}
