@@ -29,9 +29,30 @@ function Interface() {
   const [updated, setUpdated] = useState<Settings>()
   const [open, setOpen] = useState(false)
   const [notice, setNotice] = useState('')
+  const [locked, setLocked] = useState(false)
+  const [accessError, setAccessError] = useState(false)
+  const [signingIn, setSigningIn] = useState(false)
   const preferences = updated ?? initial.data ?? { language: 'en', theme: 'light', threshold: null }
   const lang = preferences.language
   const t = (key: Key) => translate(lang, key)
+  useEffect(() => {
+    const interceptor = api.interceptors.response.use(undefined, error => {
+      if (error.response?.status === 401) setLocked(true)
+      return Promise.reject(error)
+    })
+    return () => api.interceptors.response.eject(interceptor)
+  }, [])
+  async function unlock(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    setAccessError(false)
+    setSigningIn(true)
+    try {
+      await api.post('/access', { password: new FormData(event.currentTarget).get('password') })
+      setLocked(false)
+      await client.invalidateQueries()
+    } catch { setAccessError(true) }
+    finally { setSigningIn(false) }
+  }
   async function save(value: Settings) {
     try {
       const response = await api.patch<Settings>('/settings', value)
@@ -57,6 +78,12 @@ function Interface() {
     const timer = window.setTimeout(() => setNotice(''), 3500)
     return () => window.clearTimeout(timer)
   }, [notice])
+  if (locked) return <main><form className="panel details" onSubmit={unlock}>
+    <h1>AgriVision AI</h1>
+    <label>{t('accessKey')}<input name="password" type="password" required autoComplete="current-password" /></label>
+    <button className="button primary" disabled={signingIn}>{t(signingIn ? 'loading' : 'unlock')}</button>
+    {accessError && <Notice>{t('accessError')}</Notice>}
+  </form></main>
   return <Preferences.Provider value={{ lang, preferences, save }}>
     <div className="shell">
       {open && <button className="scrim" aria-label={t('cancel')} onClick={() => setOpen(false)} />}

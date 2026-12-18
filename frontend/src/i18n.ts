@@ -20,6 +20,8 @@ export const strings = {
   chartEmpty: ['Scan data will appear here.', 'Scan ka data yahan nazar aaye ga.'],
   local: ['Local workspace', 'Local workspace'], private: ['Images stay on this device', 'Tasveerain isi device par rehti hain'],
   hosted: ['Hosted workspace', 'Hosted workspace'], remoteStorage: ['Uploaded images are stored on the server', 'Upload ki gayi tasveerain server par rehti hain'],
+  accessKey: ['Workspace access key', 'Workspace ki access key'], unlock: ['Open workspace', 'Workspace kholein'],
+  accessError: ['Could not sign in. Check the workspace access key.', 'Sign in nahin hua. Workspace ki access key check karein.'],
   loading: ['Loading…', 'Load ho raha hai…'], error: ['The request failed. Try again or check the local backend.', 'Request poori nahin hui. Dobara koshish karein ya local backend check karein.'],
   upload: ['Upload a leaf photo', 'Patte ki tasveer upload karein'], drop: ['Drag and drop or browse files', 'File yahan drag karein ya browse karein'],
   formats: ['JPEG, PNG or WEBP · up to 8 MB', 'JPEG, PNG ya WEBP · 8 MB tak'], camera: ['Use camera', 'Camera istemal karein'],

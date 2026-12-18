@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!backend/
+!backend/requirements.txt
+!backend/app/
+!backend/app/**
+!knowledge_base/
+!knowledge_base/**

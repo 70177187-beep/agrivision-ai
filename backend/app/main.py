@@ -9,6 +9,8 @@ load_dotenv()
 
 import os
 import threading
+import hmac
+import time
 from time import perf_counter
 
 from fastapi import APIRouter, Depends, FastAPI, File, Form, HTTPException, Query, Request, UploadFile
@@ -20,16 +22,20 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from .db import Base, Feedback, Message, Scan, Settings, STORAGE, engine, session
+from .access import COOKIE, SESSION_SECONDS, access_key, protect_hosted_api, session_token
 from .knowledge import answer, entry
 from .model import MAX_BYTES, ModelUnavailable, classify, decode, describe, preprocess, quality, runtime, sanitize
 from .reports import report
 
 @asynccontextmanager
 async def lifespan(_):
+    if os.getenv("RAILWAY_ENVIRONMENT") and len(access_key()) < 20:
+        raise RuntimeError("Configure a hosted access key of at least 20 characters.")
     Base.metadata.create_all(engine)
     yield
 
 app = FastAPI(title="AgriVision AI", version="1.0.0", lifespan=lifespan)
+app.middleware("http")(protect_hosted_api)
 app.add_middleware(CORSMiddleware,
     allow_origins=[os.getenv("AGRIVISION_ORIGIN", "http://localhost:5173")],
     allow_methods=["GET", "POST", "PATCH", "DELETE"], allow_headers=["Content-Type"])
@@ -119,6 +125,9 @@ class Question(BaseModel):
     scan_id: str | None = Field(None, max_length=32)
     language: Language = "en"
 
+class AccessRequest(BaseModel):
+    password: str = Field(min_length=1, max_length=256)
+
 def serialize(scan):
     return dict(scan.result, id=scan.id, name=scan.name, field=scan.field, notes=scan.notes,
                 created=scan.created.isoformat() + "Z", duration_ms=scan.duration_ms, explained=scan.explained)
@@ -141,6 +150,16 @@ def active_model():
 @api.get("/health")
 def health():
     return {"status": "ok"}
+
+@api.post("/access", status_code=204)
+def authorize_access(data: AccessRequest):
+    key = access_key()
+    if not key or not hmac.compare_digest(key.encode(), data.password.encode()):
+        raise HTTPException(401, "Invalid workspace access key.")
+    response = Response(status_code=204, headers={"Cache-Control": "no-store"})
+    response.set_cookie(COOKIE, session_token(key, int(time.time()) + SESSION_SECONDS),
+                        max_age=SESSION_SECONDS, path="/", httponly=True, secure=True, samesite="lax")
+    return response
 
 @api.get("/model")
 def model_info():

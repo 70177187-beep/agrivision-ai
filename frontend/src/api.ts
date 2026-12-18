@@ -26,7 +26,7 @@ export type Analytics = {
 
 const apiOrigin = import.meta.env.VITE_API_ORIGIN?.trim().replace(/\/+$/, '') ?? ''
 export const base = apiOrigin + '/api/v1'
-export const hostedBackend = apiOrigin !== ''
+export const hostedBackend = apiOrigin !== '' || import.meta.env.VITE_HOSTED === '1'
 export const api = axios.create({ baseURL: base, timeout: 90000 })
 export const useApi = <T,>(path: string, enabled = true) =>
   useQuery({ queryKey: [path], enabled, queryFn: async () => (await api.get<T>(path)).data })

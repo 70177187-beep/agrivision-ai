@@ -70,6 +70,19 @@ def test_reliability_gate_abstains_even_when_logits_are_confident():
     result = classify(np.array([2.0, 1.0, 0.0]), meta, [], threshold=0, distance=0.1)
     assert result["status"] == "uncertain" and "entropy" in result["warnings"]
 
+def test_hosted_workspace_requires_session(client, monkeypatch):
+    key = "test-only-access-password"
+    monkeypatch.setenv("AGRIVISION_ACCESS_KEY", key)
+    url = "https://testserver/api/v1"
+    assert client.get(url + "/health").status_code == 200
+    assert client.get(url + "/scans").status_code == 401
+    assert client.post(url + "/access", json={"password": "invalid"}).status_code == 401
+    granted = client.post(url + "/access", json={"password": key})
+    assert granted.status_code == 204
+    assert "HttpOnly" in granted.headers["set-cookie"] and "Secure" in granted.headers["set-cookie"]
+    assert client.get(url + "/scans").json() == []
+    assert client.get(url + "/scans", cookies={"agrivision_access": "999999999999.invalid"}).status_code == 401
+
 def test_missing_model_and_invalid_upload(client, monkeypatch):
     def unavailable():
         raise ModelUnavailable("missing weights")
